@@ -15,7 +15,7 @@
 | 4 | [RunYourOwnAutomation.pdf](./RunYourOwnAutomation.pdf) | **직접 굴리는 자동화** (Run Your Own Automation) 무료 미리보기 · 2.1절까지 | 21쪽 | [정식판 · 13,000원](https://litt.ly/LootNiP/sale/phbhALS) |
 | 5 | [OrchestrateYourOwnAutomation.pdf](./OrchestrateYourOwnAutomation.pdf) | **직접 꾸리는 자동화** (Orchestrate Your Own Automation) 무료 미리보기 · 2.3절까지 | 21쪽 | [정식판 · 12,000원](https://litt.ly/LootNiP/sale/vANJK0p) |
 
-> 3~5번은 **『직접 하는 자동화』 3부작**의 무료 미리보기입니다. 전체 내용은 각 권의 정식판에서 확인할 수 있습니다.
+> 3~5번은 **『직접 하는 자동화』**의 무료 미리보기입니다. 전체 내용은 각 권의 정식판에서 확인할 수 있습니다.
 
 ## 루니프 공식 채널
 
