@@ -9,8 +9,8 @@
 
 | # | 파일 | 내용 | 분량 | 정식판 |
 |---|------|------|------|--------|
-| 1 | [BasicBookforPinToolProgramming.pdf](./BasicBookforPinToolProgramming.pdf) | **핀툴 프로그래밍 기본서** Part 0. PinTool Introduction — 핀툴(PinTool)로 역공학 입문하기 (무료 전자책) | 18쪽 | — |
-| 2 | [FullyAutomatingPODwithPython.pdf](./FullyAutomatingPODwithPython.pdf) | **파이썬으로 POD 완전 자동화하기** — 파이썬 왕초보의 웹자동화 이야기 (무료 전자책) | 43쪽 | — |
+| 1 | [BasicBookforPinToolProgramming.pdf](./BasicBookforPinToolProgramming.pdf) | **핀툴 프로그래밍 기본서** Part 0. PinTool Introduction — 핀툴(PinTool)로 역공학 입문하기 (무료 미리보기) | 18쪽 | — |
+| 2 | [FullyAutomatingPODwithPython.pdf](./FullyAutomatingPODwithPython.pdf) | **파이썬으로 POD 완전 자동화하기** — 파이썬 왕초보의 웹자동화 이야기 (무료 미리보기) | 43쪽 | — |
 | 3 | [BuildYourOwnAutomation.pdf](./BuildYourOwnAutomation.pdf) | **직접 만드는 자동화** (Build Your Own Automation) 무료 미리보기 · 2.1절까지 | 20쪽 | [정식판 · 12,000원](https://litt.ly/LootNiP/sale/Txjmf5n) |
 | 4 | [RunYourOwnAutomation.pdf](./RunYourOwnAutomation.pdf) | **직접 굴리는 자동화** (Run Your Own Automation) 무료 미리보기 · 2.1절까지 | 21쪽 | [정식판 · 13,000원](https://litt.ly/LootNiP/sale/phbhALS) |
 | 5 | [OrchestrateYourOwnAutomation.pdf](./OrchestrateYourOwnAutomation.pdf) | **직접 꾸리는 자동화** (Orchestrate Your Own Automation) 무료 미리보기 · 2.3절까지 | 21쪽 | [정식판 · 12,000원](https://litt.ly/LootNiP/sale/vANJK0p) |
@@ -19,17 +19,17 @@
 
 ## 루니프 공식 채널
 
-- 홈페이지: https://lootnip.pages.dev/
+- LootNiP Home: https://lootnip.pages.dev/
 - LootNiP Lab: https://lootnip-lab.pages.dev/
-- 리틀리 (전자책·미리보기): https://litt.ly/LootNiP
-- YouTube: https://www.youtube.com/@lootnip
-- 티스토리 블로그: https://lootnip.tistory.com/
-- 인스타그램: https://www.instagram.com/lootnip/
-- 스레드: https://www.threads.com/@lootnip
-- 틱톡: https://www.tiktok.com/@lootnip
-- 페이스북: https://www.facebook.com/lootnip.lootnip
-- 카카오톡 오픈채팅방: https://open.kakao.com/o/gzyDGOsd
-- 문의: lootnip@gmail.com
+- LootNiP Littly: https://litt.ly/LootNiP
+- LootNiP YouTube: https://www.youtube.com/@lootnip
+- LootNiP Tistory: https://lootnip.tistory.com/
+- LootNiP Instagram: https://www.instagram.com/lootnip/
+- LootNiP Threads: https://www.threads.com/@lootnip
+- LootNiP TikTok: https://www.tiktok.com/@lootnip
+- LootNiP Facebook: https://www.facebook.com/lootnip.lootnip
+- LootNiP KakaoTalk: https://open.kakao.com/o/gzyDGOsd
+- LootNiP E-mail: lootnip@gmail.com
 
 ## 이용 및 저작권 안내
 
