@@ -11,20 +11,6 @@
 
 릴리즈 페이지의 **Assets**에서 원하는 PDF를 눌러 내려받으세요. (자동 다운로드가 아닌 안내 페이지입니다.)
 
-## 무료 PDF
-
-| # | 파일 | 내용 | 분량 | 정식판 |
-|---|------|------|------|--------|
-| 1 | [BasicBookforPinToolProgramming.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **핀툴 프로그래밍 기본서** Part 0. PinTool Introduction — 핀툴(PinTool)로 역공학 입문하기 (무료 미리보기) | 18쪽 | — |
-| 2 | [FullyAutomatingPODwithPython.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **파이썬으로 POD 완전 자동화하기** — 파이썬 왕초보의 웹자동화 이야기 (무료 미리보기) | 43쪽 | — |
-| 3 | [BuildYourOwnAutomation.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **직접 만드는 자동화** (Build Your Own Automation) 무료 미리보기 · 2.1절까지 | 20쪽 | [정식판 · 12,000원](https://litt.ly/LootNiP/sale/Txjmf5n) |
-| 4 | [RunYourOwnAutomation.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **직접 굴리는 자동화** (Run Your Own Automation) 무료 미리보기 · 2.1절까지 | 21쪽 | [정식판 · 13,000원](https://litt.ly/LootNiP/sale/phbhALS) |
-| 5 | [OrchestrateYourOwnAutomation.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **직접 꾸리는 자동화** (Orchestrate Your Own Automation) 무료 미리보기 · 2.3절까지 | 21쪽 | [정식판 · 12,000원](https://litt.ly/LootNiP/sale/vANJK0p) |
-
-> 3~5번은 **『직접 하는 자동화』**의 무료 미리보기입니다. 전체 내용은 각 권의 정식판에서 확인할 수 있습니다.
->
-> 릴리즈 Assets에는 PDF 5종과 함께 `README.md`·`LICENSE`도 첨부되어 있습니다.
-
 ## 루니프 공식 채널
 
 - LootNiP Home: https://lootnip.pages.dev/
@@ -38,6 +24,20 @@
 - LootNiP Facebook: https://www.facebook.com/lootnip.lootnip
 - LootNiP KakaoTalk: https://open.kakao.com/o/gzyDGOsd
 - LootNiP E-mail: lootnip@gmail.com
+
+## 무료 PDF
+
+| # | 파일 | 내용 | 분량 | 정식판 |
+|---|------|------|------|--------|
+| 1 | [BasicBookforPinToolProgramming.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **핀툴 프로그래밍 기본서** Part 0. PinTool Introduction — 핀툴(PinTool)로 역공학 입문하기 (무료 미리보기) | 18쪽 | — |
+| 2 | [FullyAutomatingPODwithPython.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **파이썬으로 POD 완전 자동화하기** — 파이썬 왕초보의 웹자동화 이야기 (무료 미리보기) | 43쪽 | — |
+| 3 | [BuildYourOwnAutomation.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **직접 만드는 자동화** (Build Your Own Automation) 무료 미리보기 · 2.1절까지 | 20쪽 | [정식판 · 12,000원](https://litt.ly/LootNiP/sale/Txjmf5n) |
+| 4 | [RunYourOwnAutomation.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **직접 굴리는 자동화** (Run Your Own Automation) 무료 미리보기 · 2.1절까지 | 21쪽 | [정식판 · 13,000원](https://litt.ly/LootNiP/sale/phbhALS) |
+| 5 | [OrchestrateYourOwnAutomation.pdf](https://github.com/lootnip/FreeDistribution/releases/latest) | **직접 꾸리는 자동화** (Orchestrate Your Own Automation) 무료 미리보기 · 2.3절까지 | 21쪽 | [정식판 · 12,000원](https://litt.ly/LootNiP/sale/vANJK0p) |
+
+> 3~5번은 **『직접 하는 자동화』**의 무료 미리보기입니다. 전체 내용은 각 권의 정식판에서 확인할 수 있습니다.
+>
+> 릴리즈 Assets에는 PDF 5종과 함께 `README.md`·`LICENSE`도 첨부되어 있습니다.
 
 ## 이용 및 저작권 안내
 
